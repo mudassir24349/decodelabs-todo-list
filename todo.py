@@ -1,37 +1,38 @@
 import json
 
 def add_task(my_tasks):
-    task = input("Please enter a task that you want to add: ").strip().lower()
+    task = input("\nPlease enter a task that you want to add: ").strip().lower()
 
     if task == "":
-        print("Task can't be empty.")
+        print("\nTask can't be empty.")
     elif task in my_tasks:
-        print(f"{task} already exist.")
+        print(f"\n{task} already exist.")
     else:
         my_tasks.append(task)
-        print(f"{task} has been added successfully.")
+        print(f"\n{task} has been added successfully.")
 
 def view_task(my_task):
     if not my_task:
-        print("There isn't any task yet.")
+        print("\nThere isn't any task yet.")
     else:
-        print("========== LIST ==========")
+        print("\n\n========== LIST ==========")
+        print(f"Total tasks are: {len(my_task)}")
         for number, task in enumerate(my_task, start=1):
             print(f"{number}. {task}.")
 
 
 def delete_task(my_task):
     if not my_task:
-        print("There isn't any task. The list is empty.")
+        print("\nThere isn't any task. The list is empty.")
         return
 
-    dlt_task = input("Please enter a task that you want to delete: ").strip().lower()
+    dlt_task = input("\nPlease enter a task that you want to delete: ").strip().lower()
     
     if dlt_task in my_task:
         my_task.remove(dlt_task)
-        print(f"{dlt_task} has been successfully deleted.")
+        print(f"\n{dlt_task} has been successfully deleted.")
     else:
-        print(f"{dlt_task} wasn't found.")
+        print(f"\n{dlt_task} wasn't found.")
 
 def save_task(my_tasks):
     with open("task.json", "w") as file:
@@ -53,7 +54,7 @@ def main():
     my_tasks = load_task()
 
     while True:
-        print("========== To_Do List ==========")
+        print("\n\n========== To_Do List ==========")
         print("1. Add Task")
         print("2. View Task")
         print("3. Delete Task")
