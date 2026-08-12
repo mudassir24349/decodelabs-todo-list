@@ -34,6 +34,21 @@ You'll see a menu:
 
 Enter the number for the action you want, and follow the prompts.
 
+## Screenshots
+
+**Adding tasks:**
+![Add tasks](screenshots/01-add-tasks.png)
+![Add more tasks](screenshots/02-add-more-tasks.png)
+
+**Viewing the list:**
+![View tasks](screenshots/03-view-tasks.png)
+
+**Deleting a task:**
+![Delete task](screenshots/04-delete-task.png)
+
+**Exiting the program:**
+![Exit](screenshots/05-exit.png)
+
 ## What I Learned
 
 - Storing multiple items in a single variable using Python lists
